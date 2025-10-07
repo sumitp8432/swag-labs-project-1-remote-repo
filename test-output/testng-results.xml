@@ -5,27 +5,27 @@
       <![CDATA[Test Case Passed]]>
     </line>
   </reporter-output>
-  <suite started-at="2025-10-08T02:09:58 IST" name="Default suite" finished-at="2025-10-08T02:10:15 IST" duration-ms="16428">
+  <suite started-at="2025-10-08T03:08:34 IST" name="Default suite" finished-at="2025-10-08T03:08:40 IST" duration-ms="5557">
     <groups>
     </groups>
-    <test started-at="2025-10-08T02:09:58 IST" name="Default test" finished-at="2025-10-08T02:10:15 IST" duration-ms="16428">
-      <class name="tests.HomePageTest">
-        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:tests.HomePageTest@18078bef]" started-at="2025-10-08T02:09:58 IST" name="launchBrowser" finished-at="2025-10-08T02:10:03 IST" duration-ms="4371" status="PASS">
+    <test started-at="2025-10-08T03:08:34 IST" name="Default test" finished-at="2025-10-08T03:08:40 IST" duration-ms="5557">
+      <class name="tests.LoginPageTest">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:tests.LoginPageTest@3023df74]" started-at="2025-10-08T03:08:34 IST" name="launchBrowser" finished-at="2025-10-08T03:08:37 IST" duration-ms="2915" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchBrowser -->
-        <test-method signature="verifyProduct()[pri:3, instance:tests.HomePageTest@18078bef]" started-at="2025-10-08T02:10:03 IST" name="verifyProduct" finished-at="2025-10-08T02:10:14 IST" duration-ms="11657" status="PASS">
+        <test-method signature="loginPageTest()[pri:1, instance:tests.LoginPageTest@3023df74]" started-at="2025-10-08T03:08:37 IST" name="loginPageTest" finished-at="2025-10-08T03:08:39 IST" duration-ms="2278" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Test Case Passed]]>
             </line>
           </reporter-output>
-        </test-method> <!-- verifyProduct -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.HomePageTest@18078bef]" started-at="2025-10-08T02:10:14 IST" name="closeBrowser" finished-at="2025-10-08T02:10:15 IST" duration-ms="298" status="PASS">
+        </test-method> <!-- loginPageTest -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginPageTest@3023df74]" started-at="2025-10-08T03:08:39 IST" name="closeBrowser" finished-at="2025-10-08T03:08:40 IST" duration-ms="289" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-      </class> <!-- tests.HomePageTest -->
+      </class> <!-- tests.LoginPageTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

@@ -13,7 +13,7 @@ import utils.RetryClass;
 @Listeners(ListenerClass.class)
 public class HomePageTest extends BaseClass{
 
-	@Test(priority=3)
+	@Test(retryAnalyzer=RetryClass.class,priority=3)
 	public void verifyProduct() throws InterruptedException {
 		LoginPage login= new LoginPage(driver);
 		login.login("standard_user", "secret_sauce");

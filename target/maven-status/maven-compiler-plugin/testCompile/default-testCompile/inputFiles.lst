@@ -1,6 +1,7 @@
-C:\Users\Sumit\eclipse-workspace\project1\src\test\java\tests\BaseClass.java
-C:\Users\Sumit\eclipse-workspace\project1\src\test\java\tests\HomePageTest1.java
-C:\Users\Sumit\eclipse-workspace\project1\src\test\java\tests\LoginPageTest1.java
-C:\Users\Sumit\eclipse-workspace\project1\src\test\java\utils\ListenerClass.java
-C:\Users\Sumit\eclipse-workspace\project1\src\test\java\utils\RetryClass.java
-C:\Users\Sumit\eclipse-workspace\project1\src\test\java\utils\ScreenshotClass.java
+D:\workspace\swag-labs-project-1\src\test\java\tests\BaseClass.java
+D:\workspace\swag-labs-project-1\src\test\java\tests\HomePageTest.java
+D:\workspace\swag-labs-project-1\src\test\java\tests\LoginPageTest.java
+D:\workspace\swag-labs-project-1\src\test\java\utils\DataDrivenClass.java
+D:\workspace\swag-labs-project-1\src\test\java\utils\ListenerClass.java
+D:\workspace\swag-labs-project-1\src\test\java\utils\RetryClass.java
+D:\workspace\swag-labs-project-1\src\test\java\utils\ScreenshotClass.java
