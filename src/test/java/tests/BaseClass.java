@@ -19,6 +19,7 @@ public class BaseClass {
     	chromePrefs.put("profile.password_manager_leak_detection", false); // <======== This is the important one
     	ChromeOptions chromeOptions = new ChromeOptions();
     	chromeOptions.setExperimentalOption("prefs", chromePrefs);
+    	//chromeOptions.addArguments("--headless");
         driver = new ChromeDriver(chromeOptions);
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
         driver.manage().window().maximize();

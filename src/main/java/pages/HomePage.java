@@ -46,8 +46,8 @@ public class HomePage {
     	
     }
     
-    public void handleAlert() {
-    	driver.switchTo().alert().accept();
+    public void clickOnCart() {
+    	cartQuantity.click();
     	
     }
     
